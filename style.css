@@ -1,13 +1,25 @@
+
+
+:root{
+    --bg:#AC92A6;
+    --text:#D5C7BC;
+    --honeydew:#DEE8D5;
+    --dew:#E9FAE3;
+    --white:#FFFFFF
+}
+
+
+
 body {
     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    background-color:alicewhite;
-    color: rgb(103, 49, 49);
+    background-color:var(--bg);
+    color: var(--text);
     margin: 20px;
     text-align: center;
 }
 
 h1 {
-    background-color:rgb(95, 101, 162);
+    background-color:var(--honeydew);
 }
 
 p, ul, ol, table {
